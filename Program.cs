@@ -227,6 +227,13 @@ public class Program
             return;
         }
 
+        CopyPluginFileToAllTargets(
+            sourceRoot: sourceCharacter.xivLauncherRoamingDirectory,
+            targetCharacters: targetCharacters,
+            relativePath: "dalamudConfig.json",
+            description: "dalamud config json");
+
+
         foreach (var plugin in enabled)
         {
             // 1) Installation folder copy (required for enabled plugin)
@@ -285,11 +292,11 @@ public class Program
                 }
 
                 CopyDirectoryRecursive(sourcePath, targetPath, overwrite);
-                Console.WriteLine($"Copied {description}: {relativePath} -> {target.characterId}");
+                Console.WriteLine($"Copied {description}: {relativePath} -> {target.characterName} ({target.characterId})");
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"FAILED copying {description} '{relativePath}' to {target.characterId}: {ex.Message}");
+                Console.WriteLine($"FAILED copying {description} '{relativePath}' to {target.characterName} ({target.characterId}): {ex.Message}");
             }
         }
     }
@@ -322,11 +329,11 @@ public class Program
                 }
 
                 File.Copy(sourcePath, targetPath, overwrite);
-                Console.WriteLine($"Copied {description}: {relativePath} -> {target.characterId}");
+                Console.WriteLine($"Copied {description}: {relativePath} -> {target.characterName} ({target.characterId})");
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"FAILED copying {description} '{relativePath}' to {target.characterId}: {ex.Message}");
+                Console.WriteLine($"FAILED copying {description} '{relativePath}' to {target.characterName} ({target.characterId}): {ex.Message}");
             }
         }
     }

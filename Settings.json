@@ -1,17 +1,19 @@
 {
   "characters": [
     {
-      "characterId": "004000174B522925",
+      "characterId": "XXXXXXXXXXXXXXXX",
+      "characterName": "Steam-Example Character",
       "gameDirectory": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\FINAL FANTASY XIV Online",
-      "documentsDirectory": "%USERPROFILE%\\OneDrive\\Documents\\My Games\\FINAL FANTASY XIV - A Realm Reborn\\FFXIV_CHR004000174B522925",
+      "documentsDirectory": "%USERPROFILE%\\OneDrive\\Documents\\My Games\\FINAL FANTASY XIV - A Realm Reborn\\FFXIV_CHRXXXXXXXXXXXXXXXX",
       "xivLauncherRoamingDirectory": "%APPDATA%\\XIVLauncher",
       "xivLauncherLocalDirectory": "%LOCALAPPDATA%\\XIVLauncher",
       "isPrimary": true
     },
     {
-      "characterId": "004000174BF58D34",
+      "characterId": "XXXXXXXXXXXXXXXY",
+      "characterName": "Windows-Example Character",
       "gameDirectory": "C:\\Program Files (x86)\\SquareEnix\\FINAL FANTASY XIV - A Realm Reborn",
-      "documentsDirectory": "%USERPROFILE%\\OneDrive\\Documents\\My Games\\FINAL FANTASY XIV - A Realm Reborn\\FFXIV_CHR004000174BF58D34",
+      "documentsDirectory": "%USERPROFILE%\\OneDrive\\Documents\\My Games\\FINAL FANTASY XIV - A Realm Reborn\\FFXIV_CHRXXXXXXXXXXXXXXXY",
       "xivLauncherRoamingDirectory": "%APPDATA%\\XIVLauncher - Windows",
       "xivLauncherLocalDirectory": "%LOCALAPPDATA%\\XIVLauncher - Windows",
       "isPrimary": false
@@ -24,21 +26,21 @@
     "control0Enabled": true, // This stores Keyboard/Mouse Settings. Plain text format.
     "control1Enabled": true, // This stores Gameplay Settings. Plain text format.
     "gearsetEnabled": false, // This contains your Gear sets. Binary format.
-    "gsEnabled": false, // Unknown. Binary format.
+    "gsEnabled": true, // Unknown. Binary format.
     "hotbarEnabled": true, // This contains the contents of your Hotbars, but not their positions or such. Binary format.
     "itemFdrEnabled": false, // Item search index, used when searching for similar items. Binary format.
     "itemOdrEnabled": false, // This contains Inventory and Retainer item sort positions. Binary format.
     "keybindEnabled": true, // This contains your Keybinds. Binary format.
     "logFltrEnabled": true, // This contains your Chat log filters. Binary format.
     "macroEnabled": true, // This is your Macros. Binary format.
-    "uiSaveEnabled": false // This contains timers such as the retainer venture timer, possibly other stuff. Binary format.
+    "uiSaveEnabled": true // This contains timers such as the retainer venture timer, possibly other stuff. Binary format.
   },
   "pluginSettings": [
     {
       "pluginDirectory": "installedPlugins/AntiAfkKick-Dalamud",
       "pluginConfigFolder": null,
       "pluginConfigJson": null,
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/Artisan",
@@ -74,7 +76,7 @@
       "pluginDirectory": "installedPlugins/BDTHPlugin",
       "pluginConfigFolder": null,
       "pluginConfigJson": "pluginConfigs/BDTHPlugin.json",
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/BossModReborn",
@@ -86,7 +88,7 @@
       "pluginDirectory": "installedPlugins/DeathRecap",
       "pluginConfigFolder": null,
       "pluginConfigJson": "pluginConfigs/DeathRecap.json",
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/DelvCD",
@@ -104,13 +106,13 @@
       "pluginDirectory": "installedPlugins/EurekaTrackerAutoPopper",
       "pluginConfigFolder": null,
       "pluginConfigJson": "pluginConfigs/EurekaHelper.json",
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/FauxHollowsSolver",
       "pluginConfigFolder": null,
       "pluginConfigJson": null,
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/GatherbuddyReborn",
@@ -122,13 +124,13 @@
       "pluginDirectory": "installedPlugins/Glamourer",
       "pluginConfigFolder": "pluginConfigs/Glamourer",
       "pluginConfigJson": "pluginConfigs/Glamourer.json",
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/Globetrotter",
       "pluginConfigFolder": null,
       "pluginConfigJson": null,
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/HUDManager",
@@ -140,7 +142,7 @@
       "pluginDirectory": "installedPlugins/HuntTrainAssistant",
       "pluginConfigFolder": null,
       "pluginConfigJson": null,
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/InventoryTools",
@@ -152,13 +154,7 @@
       "pluginDirectory": "installedPlugins/ItemVendorLocation",
       "pluginConfigFolder": null,
       "pluginConfigJson": "pluginConfigs/ItemVendorLocation.json",
-      "isEnabled": false
-    },
-    {
-      "pluginDirectory": "installedPlugins/JustBackup",
-      "pluginConfigFolder": null,
-      "pluginConfigJson": "pluginConfigs/JustBackup.json",
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/Lifestream",
@@ -169,12 +165,6 @@
     {
       "pluginDirectory": "installedPlugins/LightlessSync",
       "pluginConfigFolder": "pluginConfigs/LightlessSync",
-      "pluginConfigJson": null,
-      "isEnabled": false
-    },
-    {
-      "pluginDirectory": "installedPlugins/MiniCactpotSolver",
-      "pluginConfigFolder": "pluginConfigs/MiniCactpotSolver",
       "pluginConfigJson": null,
       "isEnabled": false
     },
@@ -194,7 +184,7 @@
       "pluginDirectory": "installedPlugins/PennyPincher",
       "pluginConfigFolder": null,
       "pluginConfigJson": "pluginConfigs/PennyPincher.json",
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/Penumbra",
@@ -206,13 +196,13 @@
       "pluginDirectory": "installedPlugins/PriceInsight",
       "pluginConfigFolder": null,
       "pluginConfigJson": null,
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/Questionable",
       "pluginConfigFolder": "pluginConfigs/Questionable",
       "pluginConfigJson": "pluginConfigs/Questionable.json",
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/Redirect",
@@ -242,7 +232,7 @@
       "pluginDirectory": "installedPlugins/Splatoon",
       "pluginConfigFolder": "pluginConfigs/Splatoon",
       "pluginConfigJson": null,
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/TeleporterPlugin",
@@ -254,25 +244,25 @@
       "pluginDirectory": "installedPlugins/TextAdvance",
       "pluginConfigFolder": "pluginConfigs/TextAdvance",
       "pluginConfigJson": null,
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/TriadBuddy",
       "pluginConfigFolder": null,
       "pluginConfigJson": null,
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/vnavmesh",
       "pluginConfigFolder": "pluginConfigs/vnavmesh",
       "pluginConfigJson": "pluginConfigs/vnavmesh.json",
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/WaymarkPresetPlugin",
       "pluginConfigFolder": "pluginConfigs/WaymarkPresetPlugin",
       "pluginConfigJson": "pluginConfigs/WaymarkPresetPlugin.json",
-      "isEnabled": false
+      "isEnabled": true
     },
     {
       "pluginDirectory": "installedPlugins/WrathCombo",

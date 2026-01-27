@@ -10,6 +10,7 @@
     public class Character
     {
         public string? characterId { get; set; } = null;
+        public string? characterName { get; set; } = null;
         public string? gameDirectory { get; set; } = null;
         public string? documentsDirectory { get; set; } = null;
         public string? xivLauncherRoamingDirectory { get; set; } = null;
